@@ -1,0 +1,12 @@
+filter,noise,ms,psnr,ssim
+bilateral,kind=mix sigma=10 amount=0.04,1.9579,18.8638,0.3568
+blur3,kind=mix sigma=10 amount=0.04,0.1295,26.6729,0.5852
+blur5,kind=mix sigma=10 amount=0.04,0.1405,28.3356,0.6982
+blur7,kind=mix sigma=10 amount=0.04,0.2842,28.1289,0.7287
+gauss3,kind=mix sigma=10 amount=0.04,0.1301,26.1057,0.5614
+gauss5,kind=mix sigma=10 amount=0.04,0.1327,27.8173,0.6516
+gauss7,kind=mix sigma=10 amount=0.04,0.138,28.7183,0.7209
+median3,kind=mix sigma=10 amount=0.04,0.1157,32.4365,0.8291
+median5,kind=mix sigma=10 amount=0.04,0.211,32.1767,0.8553
+median7,kind=mix sigma=10 amount=0.04,0.4196,31.0551,0.8366
+none,kind=mix sigma=10 amount=0.04,0.0005,18.3939,0.2849
