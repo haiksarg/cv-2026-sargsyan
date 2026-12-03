@@ -1,0 +1,11 @@
+rank,filename,true,pred,p_true,p_pred,correct,why
+1,chihuahua_146.jpg,chihuahua,miniature_pinscher,0.008,0.9913,False,"похожие породы: гладкая рыжая шерсть и длинные ноги, как у рыжего пинчера"
+2,chihuahua_177.jpg,chihuahua,chihuahua,0.5664,0.5664,True,"сцена: рядом нога человека в кроссовке, собака лежит на камнях"
+3,miniature_pinscher_184.jpg,miniature_pinscher,miniature_pinscher,0.5716,0.5716,True,"похожие породы: чёрно-подпалый окрас и большие уши, как у чихуахуа"
+4,chihuahua_90.jpg,chihuahua,chihuahua,0.6954,0.6954,True,"сцена: собака мелкая, занимает малую часть кадра на газоне"
+5,miniature_pinscher_135.jpg,miniature_pinscher,miniature_pinscher,0.7263,0.7263,True,"нетипичный вид: висячие уши, морда снята крупно вблизи"
+6,Persian_224.jpg,Persian,Persian,0.7402,0.7402,True,"качество: серая кошка сливается с пёстрым покрывалом, справа пересвет"
+7,chihuahua_96.jpg,chihuahua,chihuahua,0.7535,0.7535,True,"нетипичный вид: только голова крупным планом, чёрная шерсть, седая морда"
+8,miniature_pinscher_5.jpg,miniature_pinscher,miniature_pinscher,0.7644,0.7644,True,"сцена: собака мелкая, стоит в тени в конце коридора"
+9,miniature_pinscher_125.jpg,miniature_pinscher,miniature_pinscher,0.8242,0.8242,True,"сцена: щенок мелкий, рядом ноги человека"
+10,chihuahua_178.jpg,chihuahua,chihuahua,0.8697,0.8697,True,"похожие породы: гладкий чёрно-подпалый окрас, как у пинчера"

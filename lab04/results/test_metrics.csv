@@ -1,0 +1,13 @@
+class,precision,recall,f1,support,model
+Bombay,0.9667,1.0,0.9831,29,baseline
+Persian,1.0,0.9643,0.9818,28,baseline
+chihuahua,1.0,0.931,0.9643,29,baseline
+miniature_pinscher,0.9355,1.0,0.9667,29,baseline
+macro,0.9755,0.9738,0.974,115,baseline
+accuracy,0.9739,0.9739,0.9739,115,baseline
+Bombay,1.0,1.0,1.0,29,gradual_aug
+Persian,1.0,1.0,1.0,28,gradual_aug
+chihuahua,1.0,0.9655,0.9825,29,gradual_aug
+miniature_pinscher,0.9667,1.0,0.9831,29,gradual_aug
+macro,0.9917,0.9914,0.9914,115,gradual_aug
+accuracy,0.9913,0.9913,0.9913,115,gradual_aug
